@@ -1,0 +1,10 @@
+{
+  "name": "درسنامه‌نگار — مطالعه و نگارش",
+  "short_name": "درسنامه‌نگار",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f4f7",
+  "theme_color": "#2b2f6b",
+  "dir": "rtl",
+  "lang": "fa"
+}
